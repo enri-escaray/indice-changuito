@@ -10,7 +10,6 @@ fecha,tienda,ean,nombre,precio,precio_lista
 2026-12-08,carrefour,7790070431448,Arroz largo fino Gallo 00000 en bolsa 1 kg,2900.0,2900.0
 2026-12-08,carrefour,7790070431486,Arroz largo fino 00000 Lucchetti 1 kg.,2135.0,2135.0
 2026-12-08,carrefour,7790070562258,Harina de trigo 000 Favorita con vitaminas 1 kg.,1299.0,1299.0
-2026-12-08,carrefour,7790072001014,Sal fina Celusal paquete 500 g.,1800.0,1800.0
 2026-12-08,carrefour,7790132098459,Lavandina Ayudín original 1 l.,1455.0,1455.0
 2026-12-08,carrefour,7790150006351,Café molido torrado equilibrado La Virginia 500 g.,14569.0,14569.0
 2026-12-08,carrefour,7790199000020,Harina de trigo Morixe 0000 1 kg.,1559.0,1559.0
@@ -73,17 +72,17 @@ fecha,tienda,ean,nombre,precio,precio_lista
 2026-12-08,cordiez,7790895000997,Gaseosa Coca Cola 2.250 Lt,5099.0,5099.0
 2026-12-08,cordiez,7790895003295,Agua Saborizada Pera Sin Gas Aquarius 2.25 Lt,3199.0,4599.0
 2026-12-08,cordiez,7790990003039,Detergente Ultra Lmon Magistral 500 Cc,4680.0,4680.0
-2026-12-08,cordiez,7791290796683,Acondicionador Plancha Facil Doy Pack Vivere 900 Cc,2949.0,2949.0
+2026-12-08,cordiez,7791290796683,Acondicionador Plancha Facil Doy Pack Vivere 900 Cc,2660.0,2949.0
 2026-12-08,cordiez,7791293045658,Shampoo Sedal Ceramidas Hidratante x 190 Cc,3879.0,3879.0
 2026-12-08,cordiez,7791293049496,Desodorante En Aerosol Sensitive Men Rexona 89 Gr,3880.0,4039.0
 2026-12-08,cordiez,7791337010260,YOGUR L.SEREN. CLAS. BAT.ENT. FRUT.,1099.0,1479.0
 2026-12-08,cordiez,7791337061361,Queso Casancrem Pote x 290 Grs,5389.0,6549.0
 2026-12-08,cordiez,7792540250450,Azucar Superior Ledesma 1 Kg,1599.0,1599.0
-2026-12-08,cordiez,7793704000928,Yerba Mate Suave Playadito 1 Kg,4450.0,5099.0
+2026-12-08,cordiez,7793704000928,Yerba Mate Suave Playadito 1 Kg,4450.0,5139.0
 2026-12-08,cordiez,7793890258769,Pan De Mesa Lactal 315 Gr,3185.0,3879.0
 2026-12-08,cordiez,7793940054006,Manteca La Serenisima 200 Gr,4650.0,5549.0
 2026-12-08,cordiez,7794000006065,Mayonesa Hellmanns 237 Gr,1649.0,1649.0
-2026-12-08,cordiez,7794000008595,Caldos De Verdura Knorr 6 Un,1699.0,1699.0
+2026-12-08,cordiez,7794000008595,Caldos De Verdura Knorr 6 Un,2019.0,2019.0
 2026-12-08,cordiez,7799155000197,Agua Mineral Villavicencio x 2 Lt,2630.0,3399.0
 2026-12-08,cordiez,7891150046481,Jabon Blanco Pack Dove 3 Un,7489.0,7489.0
 2026-12-08,cordiez,8445291121881,Cacao Nesquik en Polvo x 360 Grs.,5399.0,5399.0
@@ -267,12 +266,13 @@ fecha,tienda,ean,nombre,precio,precio_lista
 2026-12-08,masonline,7622201735296,Galletitas Oreo Original 118g,2639.0,2639.0
 2026-12-08,masonline,7790040139015,Galletitas Crackers Criollitas 499gr,3389.0,3389.0
 2026-12-08,masonline,7790060023684,Aceite De Girasol Cocinero 1.5 L,5543.2,6929.0
+2026-12-08,masonline,7790070231871,Aceite De Oliva Cocinero Suave 500 Ml,10199.0,13649.0
 2026-12-08,masonline,7790070336309,Fideos Matarazzo Spaghetti N°3 500g,2199.0,2199.0
 2026-12-08,masonline,7790070337085,Fideos Lucchetti Tirabuzón 500 G,1724.25,2299.0
 2026-12-08,masonline,7790070431448,Arroz Gallo Largo Fino 1 Kg,2001.3,2859.0
 2026-12-08,masonline,7790070431486,Arroz Largo Fino Lucchetti 1 Kg,1455.35,2239.0
+2026-12-08,masonline,7790070562258,Harina De Trigo Favorita 000 1 Kg,974.25,1299.0
 2026-12-08,masonline,7790072001014,Sal Fina Celusal Paquete 500 Gr,1259.3,1799.0
-2026-12-08,masonline,7790150006351,Café Molido La Virginia Torrado 500gr,10926.75,14569.0
 2026-12-08,masonline,7790199000020,Harina 0000 Morixe X 1 Kg,1559.0,1559.0
 2026-12-08,masonline,7790250016182,Papel Higiénico Higienol Fresh Hoja Simple 30 M 4 U,2649.0,2649.0
 2026-12-08,masonline,7790272001029,Aceite De Girasol Natura 1.5 L,7469.0,7469.0
@@ -291,6 +291,7 @@ fecha,tienda,ean,nombre,precio,precio_lista
 2026-12-08,masonline,7790895003295,Agua Saborizada Aquarius Pera 2.25l,4009.0,4009.0
 2026-12-08,masonline,7790990003039,Detergente Magistral Ultra Limón 500 Ml,3580.85,5509.0
 2026-12-08,masonline,7791290796683,Suavizante Vivere Plancha Fácil 900ml,3289.0,3289.0
+2026-12-08,masonline,7791290796829,Jabón En Polvo Ala Bicarbonato 800g,3329.0,3329.0
 2026-12-08,masonline,7791293045658,Shampoo Sedal Ceramidas 190ml,4279.0,4279.0
 2026-12-08,masonline,7791293049496,Desodorante Rexona Sensitive 150ml,5129.0,5129.0
 2026-12-08,masonline,7791337010260,Yogur Cremoso Entero La Serenísima Nutrición Activa Frutilla 120 G,1449.0,1449.0
@@ -303,6 +304,7 @@ fecha,tienda,ean,nombre,precio,precio_lista
 2026-12-08,masonline,7794000008595,Caldo Knorr De Verduras 48 G 6 Unidades,1401.75,1869.0
 2026-12-08,masonline,7799155000197,Agua Mineral Villavicencio Sin Gas 2 L,3199.0,3199.0
 2026-12-08,masonline,7891150046481,Jabón De Tocador Dove Original 3u 90g,7659.0,7659.0
+2026-12-08,masonline,8445291121881,Cacao En Polvo Nesquik Original 360 G,3989.4,6649.0
 2026-12-08,toledo,7509546686523,PASTA DENTAL TRIPLE BENEF,4999.0,4999.0
 2026-12-08,toledo,7622201705961,Jugo en Polvo Tang Naranja Vitamina C+D,650.0,650.0
 2026-12-08,toledo,7622201735296,Galletitas Rellenas con Crema Sabor Original,2535.0,2535.0
@@ -312,10 +314,10 @@ fecha,tienda,ean,nombre,precio,precio_lista
 2026-12-08,toledo,7790070336309,Fideos Matarazzo Spaghetti N°3 500g,2200.0,2200.0
 2026-12-08,toledo,7790070337085,Fideos Lucchetti Tirabuzón Al Huevo Nº 34 500g,2099.0,2099.0
 2026-12-08,toledo,7790070431448,Arroz Gallo Oro Largo Fino 1Kg,2499.0,2499.0
-2026-12-08,toledo,7790070431486,Arroz Lucchetti Largo Fino 1Kg,2399.0,2399.0
+2026-12-08,toledo,7790070431486,Arroz Lucchetti Largo Fino 1Kg,2499.0,2499.0
 2026-12-08,toledo,7790070562258,Harina Favorita 000 Con Vitamina Zinc 1Kg,1299.0,1299.0
 2026-12-08,toledo,7790072001014,Sal Fina Celusal en Paquete 500g,1799.0,1799.0
-2026-12-08,toledo,7790132098459,Lavandina Clásica 1lt,1575.0,1575.0
+2026-12-08,toledo,7790132098459,Lavandina Clásica 1lt,1699.0,1699.0
 2026-12-08,toledo,7790250016182,Papel Higiénico Simple Hoja 4x30Mts,3465.0,3465.0
 2026-12-08,toledo,7790387013610,Yerba Mate Taragui 4 Flex 1Kg,5759.0,5759.0
 2026-12-08,toledo,7790387800142,Té Taragui Diamantado Sin ensobrar 50Un,2299.0,2299.0
@@ -327,19 +329,19 @@ fecha,tienda,ean,nombre,precio,precio_lista
 2026-12-08,toledo,7790742348302,Leche La Serenísima Multivitaminas 3% 1L,2699.0,2699.0
 2026-12-08,toledo,7790742625304,Dulce de Leche La Serenísima Clásico 400g,4599.0,4599.0
 2026-12-08,toledo,7790895000997,Coca Cola 2.25L,6500.0,6500.0
-2026-12-08,toledo,7790990003039,DETERGENTE ULTRA LIMON,4699.0,4699.0
-2026-12-08,toledo,7791290796683,SUAVIZ PLANCHA FACIL DP,3499.0,3499.0
+2026-12-08,toledo,7790990003039,DETERGENTE ULTRA LIMON,4999.0,4999.0
+2026-12-08,toledo,7791290796683,SUAVIZ PLANCHA FACIL DP,3599.0,3599.0
 2026-12-08,toledo,7791293045658,Shampoo Ceramidas,3515.0,3515.0
 2026-12-08,toledo,7791293049496,Desodorante Antitranspirante Aerosol Sensitive,4490.0,4490.0
 2026-12-08,toledo,7791337010260,Yogur La Serenísima Entero Frutilla 120g,1649.0,1649.0
 2026-12-08,toledo,7791337061361,Queso Crema Casancrem Entero 290g,6955.0,6955.0
 2026-12-08,toledo,7793704000928,Yerba Mate Playadito Con Palo Suave 1Kg,5199.0,5199.0
 2026-12-08,toledo,7793940054006,Manteca La Serenísima 200g,5899.0,5899.0
-2026-12-08,toledo,7794000006065,Mayonesa Hellman's Clásica 237g,1875.0,1875.0
+2026-12-08,toledo,7794000006065,Mayonesa Hellman's Clásica 237g,1999.0,1999.0
 2026-12-08,toledo,7794000008595,Caldo Knorr Deshidratado De Verduras 57g,1699.0,1699.0
 2026-12-08,toledo,7799155000197,Agua Mineral Villavicencio Sin Gas 2L,3200.0,3200.0
 2026-12-08,toledo,7891150046481,Jabón Blanco Dove 3x90gr,6189.0,6189.0
-2026-12-08,toledo,8445291121881,Cacao En Polvo Nesquik Opti-Start 360g,5600.0,5600.0
+2026-12-08,toledo,8445291121881,Cacao En Polvo Nesquik Opti-Start 360g,5800.0,5800.0
 2026-12-08,vea,7622201705961,Jugo En Polvo Tang Naranja 15gr,620.0,620.0
 2026-12-08,vea,7622201735296,Galletitas Oreo Rellenas Con Crema Sabor Original 118 Gr,2690.0,2690.0
 2026-12-08,vea,7622202328947,Chocolate Milka Con Leche 55 Gr,5690.0,5690.0
