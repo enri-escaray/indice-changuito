@@ -1,4 +1,5 @@
 fecha,tienda,ean,nombre,precio,precio_lista
+2026-12-16,carrefour,7509546686523,Pasta dental Colgate triple beneficio 90 g.,4400.0,4400.0
 2026-12-16,carrefour,7622201705961,Jugo en polvo Tang naranja 15 g,599.0,599.0
 2026-12-16,carrefour,7622201735296,Galletitas dulces Oreo rellenas con crema 118 g.,2639.0,2639.0
 2026-12-16,carrefour,7622202328947,Tableta de chocolate Milka 55 grs,5439.0,5439.0
@@ -116,6 +117,7 @@ fecha,tienda,ean,nombre,precio,precio_lista
 2026-12-16,coto,7790580980801,Choclo Amarillo Cremoso Arcor Lat 350 Grm,2063.0,2063.0
 2026-12-16,coto,7790742335500,Leche Entera Clasica LA SERENISIMA Botella Larga Vida 1l,3182.0,3182.0
 2026-12-16,coto,7790742348302,Leche Multidefensas 3% LA SERENISIMA Sachet 1l,1899.04,2225.0
+2026-12-16,coto,7790742625304,DULCE DE LECHE LS ESTILO CLASICO POTE 400GR,4175.0,4175.0
 2026-12-16,coto,7790895000997,"Gaseosa Coca-Cola Sabor Original 2,25 Lt",6350.0,6350.0
 2026-12-16,coto,7790895003295,"Agua Saborizada AQUARIUS Pera 2,25 Lt",4000.0,4000.0
 2026-12-16,coto,7790990003039,Detergente MAGISTRAL Ultra Limón Botella 500ml,5505.99,5505.99
@@ -128,13 +130,14 @@ fecha,tienda,ean,nombre,precio,precio_lista
 2026-12-16,coto,7793704000928,Yerba Mate Suave PLAYADITO 1 Kg,5250.0,5250.0
 2026-12-16,coto,7793890258769,Pan Blanco LACTAL 315g,3612.99,3612.99
 2026-12-16,coto,7793940054006,Manteca LA SERENISIMA 200gr,3907.5,5210.0
+2026-12-16,coto,7794000006065,Mayonesa Clásica Hellmanns 237gr,1796.0,1796.0
 2026-12-16,coto,7794000008595,Caldo Deshidratado De Verduras Knorr 57g,1873.0,1873.0
 2026-12-16,coto,7799155000197,Agua Sin Gas Mineral Villavicencio 2000c,2400.0,3200.0
 2026-12-16,coto,7891150046481,Jabon De Tocador DOVE Original Multipack 3x90 G,7655.99,7655.99
 2026-12-16,coto,8445291121881,NESQUIK® Original Cacao en Polvo x 360gr,6209.0,6209.0
 2026-12-16,dia,7509546686523,Pasta Dental Colgate Triple Acción 90 Gr.,3300.0,4400.0
 2026-12-16,dia,7622201705961,Jugo En Polvo Tang Naranja 15 Gr.,595.0,595.0
-2026-12-16,dia,7622201735296,Galletitas Oreo Rellenas con Crema Sabor Original Menos sodio 118 Gr.,1390.0,2640.0
+2026-12-16,dia,7622201735296,Galletitas Oreo Rellenas con Crema Sabor Original Menos sodio 118 Gr.,2830.0,2830.0
 2026-12-16,dia,7622202328947,Chocolate Milka Con Leche 55 Gr.,5790.0,5790.0
 2026-12-16,dia,7790040139015,Criollitas 499 Gr.,3700.0,3700.0
 2026-12-16,dia,7790060023684,"Aceite de Girasol Cocinero 1,5 Lt.",6925.0,6925.0
@@ -202,7 +205,7 @@ fecha,tienda,ean,nombre,precio,precio_lista
 2026-12-16,disco,7790742335500,Leche La Serenisima Entera Bot 1l,3500.0,3500.0
 2026-12-16,disco,7790742348302,Leche Entera 3% Sachet 1 Lts La Serenísima,2225.0,2225.0
 2026-12-16,disco,7790742625304,Dulce De Leche La Serenisima Clasico 400g,4500.0,4500.0
-2026-12-16,disco,7790895000997,Gaseosa Coca-cola Sabor Original 2.25 L,6208.0,6208.0
+2026-12-16,disco,7790895000997,Gaseosa Coca-cola Sabor Original 2.25 L,6350.0,6350.0
 2026-12-16,disco,7790895003295,Saborizada Aquarius Pera 2.2lt,4300.0,4300.0
 2026-12-16,disco,7790990003039,Detergente para Lavavajillas Ultra Limón 500 Ml Magistral,5507.0,5507.0
 2026-12-16,disco,7791290796683,Suavizante para Ropa Plancha Fácil 900 Ml Vivere,3850.0,3850.0
@@ -221,6 +224,7 @@ fecha,tienda,ean,nombre,precio,precio_lista
 2026-12-16,disco,8445291121881,Cacao en Polvo 360 Grs Nesquik,6427.0,6427.0
 2026-12-16,jumbo,7622201705961,Jugo En Polvo Tang Naranja 15gr,599.0,599.0
 2026-12-16,jumbo,7622201735296,Galletitas Oreo Rellenas Con Crema Sabor Original 118 Gr,3050.0,3050.0
+2026-12-16,jumbo,7622202328947,Chocolate Milka Con Leche 55 Gr,5950.0,5950.0
 2026-12-16,jumbo,7790040139015,Galletitas Criollitas 499 Gr,3700.0,3700.0
 2026-12-16,jumbo,7790060023684,Aceite De Girasol Cocinero 1.5 L,7350.0,7350.0
 2026-12-16,jumbo,7790070231871,Aceite de Oliva Extra Virgen Suave 500 Ml Cocinero,15000.0,15000.0
@@ -244,7 +248,8 @@ fecha,tienda,ean,nombre,precio,precio_lista
 2026-12-16,jumbo,7790742335500,Leche La Serenisima Entera Bot 1l,3400.0,3400.0
 2026-12-16,jumbo,7790742348302,Leche Entera 3% Sachet 1 Lts La Serenísima,2225.0,2225.0
 2026-12-16,jumbo,7790742625304,Dulce De Leche La Serenisima Clasico 400g,4500.0,4500.0
-2026-12-16,jumbo,7790895000997,Gaseosa Coca-cola Sabor Original 2.25 L,6250.0,6250.0
+2026-12-16,jumbo,7790895000997,Gaseosa Coca-cola Sabor Original 2.25 L,6350.0,6350.0
+2026-12-16,jumbo,7790895003295,Saborizada Aquarius Pera 2.2lt,4300.0,4300.0
 2026-12-16,jumbo,7790990003039,Detergente para Lavavajillas Ultra Limón 500 Ml Magistral,5507.0,5507.0
 2026-12-16,jumbo,7791290796683,Suavizante para Ropa Plancha Fácil 900 Ml Vivere,3850.0,3850.0
 2026-12-16,jumbo,7791293045658,Shampoo Ceramidas 190 Ml Sedal,4650.0,4650.0
@@ -256,7 +261,6 @@ fecha,tienda,ean,nombre,precio,precio_lista
 2026-12-16,jumbo,7793890258769,Pan Blanco 315 Grs Lactal,3850.0,3850.0
 2026-12-16,jumbo,7793940054006,Manteca Ls Bienestar Animal 200 G,5211.0,5211.0
 2026-12-16,jumbo,7794000006065,Mayonesa Hellmann's Clásica Sin Tacc Doypack 237 Gr,1800.0,1800.0
-2026-12-16,jumbo,7794000008595,Caldo De Verdura En Cubos 57 Grs 6 Un Knorr,2000.0,2000.0
 2026-12-16,jumbo,7799155000197,Agua Sin Gas Villavicencio 2 L,3199.0,3199.0
 2026-12-16,jumbo,7891150046481,Jabón de Tocador Original 90 Grs x 3 Un Dove,7655.0,7655.0
 2026-12-16,jumbo,8445291121881,Cacao en Polvo 360 Grs Nesquik,6427.0,6427.0
@@ -320,6 +324,7 @@ fecha,tienda,ean,nombre,precio,precio_lista
 2026-12-16,toledo,7790250016182,Papel Higiénico Simple Hoja 4x30Mts,3465.0,3465.0
 2026-12-16,toledo,7790387013610,Yerba Mate Taragui 4 Flex 1Kg,5759.0,5759.0
 2026-12-16,toledo,7790387800142,Té Taragui Diamantado Sin ensobrar 50Un,2299.0,2299.0
+2026-12-16,toledo,7790580132170,Mermelada Arcor Damasco 454g,3449.0,3449.0
 2026-12-16,toledo,7790580138738,Polenta Prestopronta 500g,1680.0,1680.0
 2026-12-16,toledo,7790580146115,Puré de Tomate Arcor 530g,1155.0,1155.0
 2026-12-16,toledo,7790580567903,Tomates Perita Arcor 400g,1399.0,1399.0
